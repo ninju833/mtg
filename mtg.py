@@ -43,6 +43,8 @@ class Creature:
 
     #use setState to change state attribute to attacking if possible ^
 
+    #commit test
+
     
 
 
